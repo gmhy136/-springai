@@ -108,6 +108,15 @@ const router = new Router({
           }
         },
         {
+          path: "voucher",
+          component: () =>
+            import(/* webpackChunkName: "shopTable" */ "@/views/voucher/index.vue"),
+          meta: {
+            title: "优惠券管理",
+            icon: "icon-download"
+          }
+        },
+        {
           path: "employee",
           component: () =>
             import(/* webpackChunkName: "shopTable" */ "@/views/employee/index.vue"),

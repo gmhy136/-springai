@@ -51,7 +51,7 @@
 
 <script lang="ts">
 import { Component, Vue, Watch } from 'vue-property-decorator'
-import { Route } from 'vue-router'
+// // import { Route } from 'vue-router'  // removed: not exported in vue-router 3.6+
 import { Form as ElForm, Input } from 'element-ui'
 import { UserModule } from '@/store/modules/user'
 import { isValidUsername } from '@/utils/validate'
@@ -90,7 +90,7 @@ export default class extends Vue {
   private redirect?: string
 
   @Watch('$route', { immediate: true })
-  private onRouteChange(route: Route) {}
+  private onRouteChange(route: any) {}
 
   // 登录
   private handleLogin() {
